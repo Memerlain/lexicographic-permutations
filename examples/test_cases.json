@@ -1,0 +1,33 @@
+{
+  "algorithm": "Self-Bootstrapping Corecursive Hamming Weight Generator",
+  "directory": "amirlalgo",
+  "test_cases": [
+    { "id": 1,  "category": "invalid_input", "N": 0,  "H": 0,  "expected_count": 0,     "expected_sequence": [] },
+    { "id": 2,  "category": "invalid_input", "N": 5,  "H": 0,  "expected_count": 0,     "expected_sequence": [] },
+    { "id": 3,  "category": "invalid_input", "N": 5,  "H": -1, "expected_count": 0,     "expected_sequence": [] },
+    { "id": 4,  "category": "invalid_input", "N": 4,  "H": 5,  "expected_count": 0,     "expected_sequence": [] },
+    { "id": 5,  "category": "invalid_input", "N": 65, "H": 3,  "expected_count": 0,     "expected_sequence": [] },
+    { "id": 6,  "category": "base_case",     "N": 1,  "H": 1,  "expected_count": 1,     "expected_sequence": [1] },
+    { "id": 7,  "category": "base_case",     "N": 4,  "H": 1,  "expected_count": 4,     "expected_sequence": [1, 2, 4, 8] },
+    { "id": 8,  "category": "base_case",     "N": 8,  "H": 1,  "expected_count": 8,     "expected_sequence": [1, 2, 4, 8, 16, 32, 64, 128] },
+    { "id": 9,  "category": "full_weight",   "N": 2,  "H": 2,  "expected_count": 1,     "expected_sequence": [3] },
+    { "id": 10, "category": "full_weight",   "N": 5,  "H": 5,  "expected_count": 1,     "expected_sequence": [31] },
+    { "id": 11, "category": "full_weight",   "N": 10, "H": 10, "expected_count": 1,     "expected_sequence": [1023] },
+    { "id": 12, "category": "small",         "N": 3,  "H": 2,  "expected_count": 3,     "expected_sequence": [3, 5, 6] },
+    { "id": 13, "category": "small",         "N": 4,  "H": 2,  "expected_count": 6,     "expected_sequence": [3, 5, 6, 9, 10, 12] },
+    { "id": 14, "category": "small",         "N": 5,  "H": 2,  "expected_count": 10,    "expected_sequence": [3, 5, 6, 9, 10, 12, 17, 18, 20, 24] },
+    { "id": 15, "category": "small",         "N": 5,  "H": 3,  "expected_count": 10,    "expected_sequence": [7, 11, 13, 14, 19, 21, 22, 25, 26, 28] },
+    { "id": 16, "category": "medium",        "N": 6,  "H": 3,  "expected_count": 20,    "expected_sequence": [7, 11, 13, 14, 19, 21, 22, 25, 26, 28, 35, 37, 38, 41, 42, 44, 49, 50, 52, 56] },
+    { "id": 17, "category": "worked_example","N": 7,  "H": 4,  "expected_count": 35,    "expected_sequence": [15, 23, 27, 29, 30, 39, 43, 45, 46, 51, 53, 54, 57, 58, 60, 71, 75, 77, 78, 83, 85, 86, 89, 90, 92, 99, 101, 102, 105, 106, 108, 113, 114, 116, 120] },
+    { "id": 18, "category": "medium",        "N": 8,  "H": 4,  "expected_count": 70,    "first_element": 15, "last_element": 240 },
+    { "id": 19, "category": "medium",        "N": 8,  "H": 5,  "expected_count": 56,    "first_element": 31, "last_element": 248 },
+    { "id": 20, "category": "medium",        "N": 10, "H": 5,  "expected_count": 252,   "first_element": 31, "last_element": 992 },
+    { "id": 21, "category": "medium",        "N": 12, "H": 6,  "expected_count": 924,   "first_element": 63, "last_element": 4032 },
+    { "id": 22, "category": "stress",        "N": 16, "H": 8,  "expected_count": 12870, "first_element": 255, "last_element": 65280 },
+    { "id": 23, "category": "64bit_edge",    "N": 64, "H": 1,  "expected_count": 64,    "first_element": 1, "last_element": "9223372036854775808" },
+    { "id": 24, "category": "64bit_edge",    "N": 64, "H": 2,  "expected_count": 2016,  "first_element": 3, "last_element": "13835058055282163712" },
+    { "id": 25, "category": "64bit_edge",    "N": 63, "H": 62, "expected_count": 63,    "first_element": "4611686018427387903", "last_element": "9223372036854775806" },
+    { "id": 26, "category": "64bit_edge",    "N": 64, "H": 63, "expected_count": 64,    "first_element": "9223372036854775807", "last_element": "18446744073709551614" },
+    { "id": 27, "category": "64bit_edge",    "N": 64, "H": 64, "expected_count": 1,     "first_element": "18446744073709551615", "last_element": "18446744073709551615" }
+  ]
+}

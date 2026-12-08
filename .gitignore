@@ -1,0 +1,24 @@
+# macOS
+.DS_Store
+
+# Compiled binaries & build artifacts
+*.o
+*.out
+*.dSYM/
+/bootstrap_sequential
+/hamming_algo_test
+examples/bootstrap_sequential
+examples/hamming_algo_test
+bench
+bench_gpu
+selftest
+probe
+cpu_probe
+column_consume
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Private working notes (kept locally, not published)
+CONTEXT.md
